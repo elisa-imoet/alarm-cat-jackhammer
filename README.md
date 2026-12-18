@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/elisa-imoet/alarm-cat-jackhammer/rank.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 [![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/elisa-imoet/alarm-cat-jackhammer/reward.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
-The jackhammer was a massage: a frantic alarm clock jackhammers the pillow, and the impossibly sleepy orange cat enjoys it as a massage and sleeps deeper. One caption-free image, no text.
+Fresh edition: the little red alarm clock gave up on ringing and jacked up the whole bed with a red floor jack, tilting mattress, blue quilt and pillow together — and the huge orange cat hugs its pillow and sleeps on, blissfully unbothered. One caption-free photorealistic image, no text.
 
 ## Run it
 
